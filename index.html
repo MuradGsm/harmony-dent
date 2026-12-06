@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dental Harmony — Diş klinikası, Bakı</title>
+<meta name="description" content="Dental Harmony: estetik təbəssüm, ağrısız müalicə, implant, protez, zirkon və breket. Əhmədli, Bakı.">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#2E2A7A;--sky:#4BAEE3;--ice:#EAF4FB;--ink:#17153A;--mut:#5A5C7A;
+  --bg:#fff;--surface:#F4F9FD;--line:#D9E6F0;--panel:#2E2A7A;--head:#2E2A7A;--link:#2E2A7A;--field:#fff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F0E24;--surface:#16153A;--line:#2A2958;--ink:#EEF0FF;--mut:#A3A6CC;--panel:#1F1D5C;--head:#fff;--link:#7CC6F0;--ice:#16153A;--field:#0F0E24}}
+:root[data-theme="dark"]{--bg:#0F0E24;--surface:#16153A;--line:#2A2958;--ink:#EEF0FF;--mut:#A3A6CC;--panel:#1F1D5C;--head:#fff;--link:#7CC6F0;--ice:#16153A;--field:#0F0E24}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Onest,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.lg{background:url(data:image/png;base64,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) center/contain no-repeat;aspect-ratio:140/182}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:-.01em}
+.brand .lg{width:34px;background-color:#fff;border-radius:6px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--mut)}.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;padding:13px 24px;border-radius:999px;font-size:16px;transition:background .15s}
+.btn:hover{background:#3d38a0}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.alt:hover{box-shadow:inset 0 0 0 1.5px var(--sky)}
+.btn.sky{background:var(--sky);color:#0b1030}.btn.sky:hover{background:#6bbdea}
+@media(max-width:860px){.nav ul{display:none}}
+
+.hero{padding:76px 0 0;background:var(--ice);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+h1{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.035em;margin:0 0 22px;font-weight:800;color:var(--head)}
+.lead{font-size:19px;color:var(--mut);max-width:30em;margin:0 0 32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 16px;font-size:14px;font-weight:500;color:var(--mut)}
+.art{position:relative;aspect-ratio:1/1;max-width:440px;margin-left:auto;width:100%}
+.art .blob{position:absolute;inset:6% 0 0 8%;background:var(--navy);border-radius:50% 50% 46% 46% / 40% 40% 60% 60%}
+.art .ring{position:absolute;inset:0 14% 22% 0;border:2px solid var(--sky);border-radius:50%}
+.art .lg{position:absolute;left:50%;top:48%;width:46%;transform:translate(-50%,-50%);background-color:#fff;border-radius:50%;padding:0;aspect-ratio:1/1;background-size:72%}
+.art .chip{position:absolute;background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 16px;font-size:14px;font-weight:600;box-shadow:0 8px 24px rgba(23,21,58,.18)}
+.art .c1{left:-2%;bottom:20%}.art .c2{right:0;top:12%}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.art{margin:0 auto;max-width:320px}.hero{padding-top:48px}}
+
+.strip{background:var(--bg)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0;transform:translateY(-1px)}
+.strip .it{padding:30px 28px;border-left:1px solid var(--line)}
+.strip .it:first-child{border-left:0;padding-left:0}
+.strip small{display:block;color:var(--mut);font-size:14px}
+.strip b{font-size:21px;font-weight:700;letter-spacing:-.01em}
+.strip a{text-decoration:none}.strip a:hover b{color:var(--link)}
+@media(max-width:760px){.strip .wrap{grid-template-columns:1fr}.strip .it{border-left:0;border-top:1px solid var(--line);padding:18px 0}.strip .it:first-child{border-top:0}}
+
+section{padding:92px 0}
+h2{font-size:clamp(28px,3.8vw,44px);line-height:1.1;letter-spacing:-.025em;margin:0 0 14px;font-weight:700}
+.sub{color:var(--mut);max-width:36em;margin:0 0 44px}
+
+.svc{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
+.tabs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.tab{font:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 4px;font-size:19px;font-weight:600;color:var(--mut);cursor:pointer;display:flex;justify-content:space-between}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected=true]{color:var(--head);box-shadow:inset 3px 0 0 var(--sky);padding-left:18px}
+.pane{background:var(--surface);border-radius:24px;padding:40px;min-height:340px}
+.pane h3{margin:0 0 10px;font-size:30px;letter-spacing:-.02em;color:var(--head)}
+.pane p{color:var(--mut);margin:0 0 22px;max-width:36em}
+.pane ul{margin:0 0 28px;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
+.pane li{padding-left:22px;position:relative}
+.pane li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--sky)}
+@media(max-width:860px){.svc{grid-template-columns:1fr;gap:24px}.tabs{flex-direction:row;overflow-x:auto;border-top:0;border-bottom:1px solid var(--line)}.tab{white-space:nowrap;border-bottom:0;padding:12px 16px}.tab[aria-selected=true]{box-shadow:inset 0 -3px 0 var(--sky);padding-left:16px}.pane{padding:26px}.pane ul{grid-template-columns:1fr}}
+
+.why{background:var(--surface)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.cols h3{margin:0 0 8px;font-size:21px}.cols p{margin:0;color:var(--mut)}
+.cols div{border-left:3px solid var(--sky);padding-left:20px}
+@media(max-width:820px){.cols{grid-template-columns:1fr;gap:28px}}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:var(--panel);color:#fff;border-radius:22px;padding:28px 24px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--sky);color:#0b1030;font-weight:700;margin-bottom:46px}
+.steps h3{margin:0 0 6px;font-size:20px}.steps p{margin:0;color:#C9CCF3;font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:1fr}.steps li::before{margin-bottom:22px}}
+
+.team{background:var(--ice)}
+.team .box{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:28px;padding:44px}
+.team p{color:var(--mut);margin:0;max-width:38em}
+@media(max-width:760px){.team .box{grid-template-columns:1fr;padding:30px 24px}}
+
+.faq{max-width:760px}
+details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 0;font-size:19px;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--sky);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--mut)}
+
+.contact{background:var(--surface)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+dl{margin:0}dt{font-weight:600;font-size:15px;color:var(--mut);margin-top:20px}dd{margin:2px 0 0;font-size:19px}
+dd a{color:var(--link);text-underline-offset:4px}
+form{background:var(--navy);color:#fff;border-radius:28px;padding:40px}
+form h3{margin:0 0 6px;font-size:28px;letter-spacing:-.02em}
+form>p{margin:0 0 22px;color:#C9CCF3}
+label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+input,select{width:100%;font:inherit;color:var(--ink);background:var(--field);border:1.5px solid transparent;border-radius:12px;padding:13px 14px}
+input:focus,select:focus{outline:3px solid var(--sky);outline-offset:1px}
+form .btn{width:100%;margin-top:22px}
+.note{font-size:13px;color:#C9CCF3;margin:12px 0 0}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr;gap:36px}form{padding:28px 22px}}
+
+footer{padding:36px 0;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:28px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.view{display:none}.view.on{display:block}
+.ph{padding:64px 0 52px;background:var(--ice)}.ph h1{font-size:clamp(34px,5vw,56px);margin:0 0 12px}.ph p{margin:0;color:var(--mut);max-width:36em;font-size:19px}
+.pv{padding:76px 0}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.dr{background:var(--bg);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.av{display:block;width:100%;height:auto}.dr .tx{padding:20px 22px 24px}.dr h3{margin:0;font-size:20px}.dr span{color:var(--link);font-size:14px;font-weight:600}.dr p{margin:8px 0 0;color:var(--mut);font-size:15px}
+.pc{display:block;text-decoration:none;border:1px solid var(--line);border-radius:24px;padding:28px;background:var(--bg);transition:border-color .15s}
+.pc:hover{border-color:var(--sky)}.pc i{font-style:normal;font-size:13px;font-weight:600;background:var(--ice);color:var(--link);border-radius:999px;padding:4px 12px}
+.pc h3{margin:16px 0 8px;font-size:22px;line-height:1.2;letter-spacing:-.01em}.pc p{margin:0 0 16px;color:var(--mut);font-size:15px}.pc b{color:var(--link);font-size:15px}
+.row2{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:36px}.row2 h2,.row2 .sub{margin:0}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal div{aspect-ratio:4/3;border-radius:20px;display:flex;align-items:end;padding:16px;font-weight:600;color:#fff;background:linear-gradient(160deg,var(--navy),#4a6fc0 60%,var(--sky))}
+.gal div:nth-child(even){background:linear-gradient(200deg,#3a8fc4,var(--sky) 55%,#9fd5f2);color:#0b1030}
+.txt{max-width:700px}.txt p{margin:0 0 20px;font-size:18px}.txt a.back{color:var(--link);font-weight:600;text-decoration:none}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.band{background:var(--navy);color:#fff;border-radius:28px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.band h2{margin:0 0 6px;color:#fff}.band p{margin:0;color:#C9CCF3}
+.nav ul a.on{color:var(--ink);font-weight:600}
+.fc{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px;border-top:1px solid var(--line);padding-top:32px}.fc b{color:var(--ink);display:block;margin-bottom:8px}.fc a{display:block;text-decoration:none;margin:4px 0}.fc a:hover{color:var(--link)}
+@media(max-width:860px){.g3,.gal{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.fc{grid-template-columns:1fr}.band{padding:32px 24px}}
+@media(max-width:540px){.g3,.gal{grid-template-columns:1fr}}
+.ic{width:26px;height:26px;color:var(--sky);flex:none}
+.bx{width:48px;height:48px;border-radius:14px;background:var(--ice);display:grid;place-items:center;flex:none}
+.strip .it{display:flex;gap:14px;align-items:center}.cols .bx{margin-bottom:14px;background:var(--bg)}
+.tab span{display:flex;gap:12px;align-items:center}.tab .ic{width:22px;height:22px}
+.gal figure{margin:0;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3}.gal figure svg{width:100%;height:100%;display:block}
+.gal figcaption{position:absolute;left:12px;bottom:10px;background:rgba(255,255,255,.93);color:#17153A;font-size:13px;font-weight:600;border-radius:999px;padding:3px 12px}
+</style></head><body><header><div class="wrap nav">
+<a class="brand" href="#ana"><span class="lg" role="img" aria-label="Dental Harmony loqosu"></span>Dental Harmony</a>
+<ul id="nv"><li><a href="#ana">Əsas</a></li><li><a href="#haqqimizda">Haqqımızda</a></li><li><a href="#xidmetler">Xidmətlər</a></li><li><a href="#hekimler">Həkimlər</a></li><li><a href="#blog">Blog</a></li><li><a href="#elaqe">Əlaqə</a></li></ul>
+<a class="btn" href="#elaqe">Qəbula yazıl</a></div></header><main id="top"><div class="view" id="v-ana"><div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Estetik təbəssüm. Ağrısız müalicə.</h1>
+        <p class="lead">Dental Harmony klinikasında peşəkar həkim kollektivi dişlərinizin sağlamlığına və gözəlliyinə qayğı göstərir.</p>
+        <div class="actions">
+          <a class="btn" href="#elaqe">Qəbula yazıl</a>
+          <a class="btn alt" href="#xidmetler">Xidmətlərə bax</a>
+        </div>
+        <ul class="tags"><li>Diş müalicəsi</li><li>Protez</li><li>İmplant</li><li>Zirkon</li><li>Breket</li></ul>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="blob"></div><div class="ring"></div><div class="lg"></div>
+        <div class="chip c1">Ağrısız müalicə</div><div class="chip c2">Estetik təbəssüm</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <a class="it" href="tel:+994707733300"><small>Zəng edin</small><b>+994 70 773 33 00</b></a>
+      <a class="it" href="https://maps.app.goo.gl/qsLy9uAGcdGRaGFFA" target="_blank" rel="noopener"><small>Ünvan</small><b>Əhmədli, Qədir Məmmədov küç.</b></a>
+      <a class="it" href="https://www.instagram.com/dentalharmony.az/" target="_blank" rel="noopener"><small>Instagram</small><b>@dentalharmony.az</b></a>
+    </div>
+  </div>
+
+  <section class="why">
+    <div class="wrap">
+      <h2>Niyə Dental Harmony</h2>
+      <p class="sub">Müalicənin nəticəsi qədər, onun necə keçməsi də vacibdir.</p>
+      <div class="cols">
+        <div><h3>Estetik təbəssüm</h3><p>Müalicə yalnız sağlamlığı deyil, dişlərin görünüşünü və gülüşün ahəngini də nəzərə alır.</p></div>
+        <div><h3>Ağrısız müalicə</h3><p>Prosedurlar mümkün qədər rahat və narahatlıq yaratmadan aparılır.</p></div>
+        <div><h3>Peşəkar həkim kollektivi</h3><p>Hər istiqamət üzrə təcrübəli mütəxəssislər müalicənin hər mərhələsində yanınızdadır.</p></div>
+      </div>
+    </div>
+  </section><section class="pv"><div class="wrap"><div class="row2"><div><h2>Həkimlərimiz</h2><p class="sub">Hər istiqamət üzrə təcrübəli mütəxəssislər.</p></div><a class="btn alt" href="#hekimler">Hamısına bax</a></div><div class="g3" id="dh"></div></div></section><section class="pv why"><div class="wrap"><div class="row2"><div><h2>Blog</h2><p class="sub">Diş sağlamlığı haqqında faydalı yazılar.</p></div><a class="btn alt" href="#blog">Hamısına bax</a></div><div class="g3" id="bh"></div></div></section><section class="pv"><div class="wrap"><div class="band"><div><h2>Müayinəyə yazılın</h2><p>Zəng edin, uyğun vaxtı birlikdə seçək.</p></div><a class="btn sky" href="tel:+994707733300">+994 70 773 33 00</a></div></div></section></div><div class="view" id="v-haqqimizda"><div class="ph"><div class="wrap"><h1>Haqqımızda</h1><p>Dental Harmony — Bakının Əhmədli ərazisində diş klinikası.</p></div></div><section><div class="wrap"><div class="about"><div class="txt"><h2>Rahat müalicə, gözəl nəticə</h2><p>Klinikamızda diş müalicəsi, protez, implant, zirkon və breket xidmətləri bir yerdə təqdim olunur.</p><p>Məqsədimiz hər pasiyentin özünü rahat hiss etdiyi mühitdə estetik və ağrısız müalicə təmin etməkdir.</p><a class="btn" href="#hekimler">Həkimlərimizlə tanış olun</a></div><div class="gal" id="gal2" style="grid-template-columns:1fr 1fr"></div></div></div></section><section class="why">
+    <div class="wrap">
+      <h2>Bizim prinsiplərimiz</h2>
+      <p class="sub">Müalicənin nəticəsi qədər, onun necə keçməsi də vacibdir.</p>
+      <div class="cols">
+        <div><h3>Estetik təbəssüm</h3><p>Müalicə yalnız sağlamlığı deyil, dişlərin görünüşünü və gülüşün ahəngini də nəzərə alır.</p></div>
+        <div><h3>Ağrısız müalicə</h3><p>Prosedurlar mümkün qədər rahat və narahatlıq yaratmadan aparılır.</p></div>
+        <div><h3>Peşəkar həkim kollektivi</h3><p>Hər istiqamət üzrə təcrübəli mütəxəssislər müalicənin hər mərhələsində yanınızdadır.</p></div>
+      </div>
+    </div>
+  </section><section><div class="wrap"><h2>Klinikadan anlar</h2><p class="sub">Klinikamızın mühiti və pasiyentlərimizin təbəssümü.</p><div class="gal" id="gal"></div></div></section><section class="pv"><div class="wrap"><div class="band"><div><h2>Müayinəyə yazılın</h2><p>Zəng edin, uyğun vaxtı birlikdə seçək.</p></div><a class="btn sky" href="tel:+994707733300">+994 70 773 33 00</a></div></div></section></div><div class="view" id="v-xidmetler"><div class="ph"><div class="wrap"><h1>Xidmətlər</h1><p>Müayinədən protezləşdirməyə qədər bir klinikada.</p></div></div><section>
+    <div class="wrap">
+      
+      
+      <div class="svc">
+        <div class="tabs" role="tablist" aria-label="Xidmətlər"></div>
+        <div class="pane" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </section><section>
+    <div class="wrap">
+      <h2>Qəbul necə keçir</h2>
+      <p class="sub">Dörd sadə addım: zəngdən müalicənin nəticəsinə qədər.</p>
+      <ol class="steps">
+        <li><h3>Qeydiyyat</h3><p>Zəng edin və ya formanı doldurun, sizə uyğun vaxtı təyin edək.</p></li>
+        <li><h3>Müayinə</h3><p>Həkim vəziyyəti qiymətləndirir və sizinlə seçimləri müzakirə edir.</p></li>
+        <li><h3>Müalicə planı</h3><p>Mərhələlər, müddət və xərc əvvəlcədən izah olunur.</p></li>
+        <li><h3>Müalicə</h3><p>Plan üzrə rahat şəraitdə müalicə və sonrakı baxış.</p></li>
+      </ol>
+    </div>
+  </section><section>
+    <div class="wrap">
+      <h2>Tez-tez verilən suallar</h2>
+      <p class="sub">Qəbula gəlməzdən əvvəl bilmək istədikləriniz.</p>
+      <div class="faq">
+        <details><summary>Qəbula necə yazıla bilərəm?</summary><p>+994 70 773 33 00 nömrəsinə zəng edə, bu səhifədəki formanı doldura və ya Instagram-da @dentalharmony.az səhifəmizə yaza bilərsiniz.</p></details>
+        <details><summary>Müalicə ağrılı olacaqmı?</summary><p>Ağrısız müalicə bizim əsas prinsipimizdir. Narahatlığınız varsa, qəbuldan əvvəl həkimə bildirin.</p></details>
+        <details><summary>Müalicə planı necə hazırlanır?</summary><p>Həkim müayinə aparır, sizinlə birlikdə seçimləri müzakirə edir və müalicə mərhələlərini izah edir.</p></details>
+        <details><summary>Klinika harada yerləşir?</summary><p>Əhmədli qəsəbəsində, Qədir Məmmədov küçəsində. Dəqiq yer üçün Google Maps linkindən istifadə edin.</p></details>
+      </div>
+    </div>
+  </section></div><div class="view" id="v-hekimler"><div class="ph"><div class="wrap"><h1>Həkimlərimiz</h1><p>Peşəkar həkim kollektivi.</p></div></div><section><div class="wrap"><div class="g3" id="dall"></div></div></section><section class="pv"><div class="wrap"><div class="band"><div><h2>Müayinəyə yazılın</h2><p>Zəng edin, uyğun vaxtı birlikdə seçək.</p></div><a class="btn sky" href="tel:+994707733300">+994 70 773 33 00</a></div></div></section></div><div class="view" id="v-blog"><div class="ph"><div class="wrap"><h1>Blog</h1><p>Diş sağlamlığı haqqında faydalı yazılar.</p></div></div><section><div class="wrap"><div class="g3" id="ball"></div></div></section></div><div class="view" id="v-post"><section><div class="wrap"><div class="txt" id="pb"></div></div></section></div><div class="view" id="v-elaqe"><div class="ph"><div class="wrap"><h1>Əlaqə</h1><p>Zəng edin, yazın və ya klinikaya gəlin.</p></div></div><section class="contact">
+    <div class="wrap">
+      <div>
+        <h2>Bizimlə əlaqə</h2>
+        <dl>
+          <dt>Telefon</dt><dd><a href="tel:+994707733300">+994 70 773 33 00</a></dd>
+          <dt>Ünvan</dt><dd>Əhmədli, Qədir Məmmədov küç., Bakı</dd>
+          <dt>Xəritə</dt><dd><a href="https://maps.app.goo.gl/qsLy9uAGcdGRaGFFA" target="_blank" rel="noopener">Google Maps-də aç</a></dd>
+          <dt>Instagram</dt><dd><a href="https://www.instagram.com/dentalharmony.az/" target="_blank" rel="noopener">@dentalharmony.az</a></dd>
+        </dl>
+      </div>
+      <form id="f">
+        <h3>Qəbula yazılın</h3>
+        <p>Məlumatlarınızı göndərin, sizinlə əlaqə saxlayaq.</p>
+        <label for="n">Ad</label><input id="n" required autocomplete="name">
+        <label for="p">Telefon</label><input id="p" type="tel" required autocomplete="tel" placeholder="+994">
+        <label for="s">Xidmət</label><select id="s"></select>
+        <button class="btn sky" type="submit">WhatsApp ilə göndər</button>
+        <p class="note">Düyməyə basanda WhatsApp açılacaq, mesaj hazır olacaq.</p>
+      </form>
+    </div>
+  </section></div></main><footer><div class="wrap"><div class="fc"><div><b>Dental Harmony</b>Əhmədli, Qədir Məmmədov küç., Bakı<br><a href="tel:+994707733300">+994 70 773 33 00</a></div><div><b>Səhifələr</b><a href="#haqqimizda">Haqqımızda</a><a href="#xidmetler">Xidmətlər</a><a href="#hekimler">Həkimlər</a><a href="#blog">Blog</a></div><div><b>Sosial</b><a href="https://www.instagram.com/dentalharmony.az/" target="_blank" rel="noopener">Instagram</a><a href="https://maps.app.goo.gl/qsLy9uAGcdGRaGFFA" target="_blank" rel="noopener">Google Maps</a></div></div></div></footer><script>
+var S=[
+["Diş müalicəsi","Kariesdən diş kökünün iltihabına qədər müalicə rahat və dəqiq aparılır.",["Karies müalicəsi","Kanal müalicəsi","Estetik plomblar","Ağrı və iltihabın müalicəsi"]],
+["Protez","İtirilmiş dişlərin bərpası: funksional və təbii görünüşlü protezlər.",["Çıxarılan protezlər","Çıxarılmayan protezlər","İmplant üzərində protez","Estetik bərpa"]],
+["İmplant","Çıxarılmış dişin yerinə uzunmüddətli və etibarlı həll.",["Konsultasiya","Müayinə və planlaşdırma","İmplantasiya","İmplant üzərində protez"]],
+["Zirkon","Təbii dişə bənzər estetik örtüklər və tac.",["Zirkon tac","Estetik örtüklər","Gülüşün bərpası","Rəng və forma seçimi"]],
+["Breket","Dişlərin düzülüşünün və dişləmənin düzəldilməsi.",["Breket sistemləri","Düzgün dişləmə","Müalicə planı","Nəzarət müayinələri"]]
+];
+var T=document.querySelector('.tabs'),P=document.querySelector('.pane'),sel=document.getElementById('s');
+S.forEach(function(x,i){
+  var b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.textContent=x[0];
+  b.onclick=function(){show(i)};T.appendChild(b);
+  var o=document.createElement('option');o.textContent=x[0];sel.appendChild(o);
+});
+var o2=document.createElement('option');o2.textContent='Digər / müayinə';sel.appendChild(o2);
+function show(i){
+  var x=S[i];
+  [].forEach.call(T.children,function(b,j){b.setAttribute('aria-selected',j===i)});
+  P.innerHTML='<h3></h3><p></p><ul></ul><a class="btn" href="#elaqe">Qəbula yazıl</a>';
+  P.querySelector('h3').textContent=x[0];P.querySelector('p').textContent=x[1];
+  x[2].forEach(function(t){var l=document.createElement('li');l.textContent=t;P.querySelector('ul').appendChild(l)});
+}
+show(0);
+document.getElementById('f').onsubmit=function(e){
+  e.preventDefault();
+  var m='Salam! Qəbula yazılmaq istəyirəm.\nAd: '+n.value+'\nTelefon: '+p.value+'\nXidmət: '+s.value;
+  window.open('https://wa.me/994707733300?text='+encodeURIComponent(m),'_blank');
+};
+
+var D=[["Leyla Quliyeva","Baş həkim, terapevt","Diş müalicəsi və estetik bərpa.","#E8B999","#4a3426",1,"#D6EBF8"],
+["Rövşən Əliyev","İmplantoloq","İmplantasiya və cərrahi müalicə.","#D9A67E","#1f1a17",0,"#E4E3F7"],
+["Nərmin Cəfərova","Ortodont","Breket və dişləmin düzəldilməsi.","#F0C9A8","#2b2118",1,"#D6EBF8"],
+["Tural Hüseynov","Ortoped","Protez, zirkon və tac.","#C98F66","#2a1d14",0,"#E4E3F7"],
+["Səbinə İsmayılova","Periodontoloq","Diş əti müalicəsi və gigiyena.","#E8B999","#6b4630",1,"#D6EBF8"],
+["Kamal Rzayev","Uşaq stomatoloqu","Uşaqlar üçün rahat qəbul.","#D9A67E","#3a2a1e",0,"#E4E3F7"]];
+var B=[["Gigiyena","Dişləri düzgün necə təmizləməli","3 dəq",["Dişləri gündə iki dəfə, hər dəfə təxminən iki dəqiqə təmizləmək tövsiyə olunur. Florlu pasta və yumşaq fırça seçin.","Diş fırçasını hər üç ayda bir və ya saçaqlanan kimi dəyişin. Diş ipi fırçanın çata bilmədiyi aralıqları təmizləyir.","Ağrı olmasa belə, ildə iki dəfə həkim müayinəsindən keçmək problemləri erkən mərhələdə aşkar etməyə kömək edir."]],
+["İmplant","İmplant nədir və kimlərə uyğundur","4 dəq",["İmplant çənə sümüyünə yerləşdirilən süni diş kökü, üzərinə isə tac bərkidilir. Çıxarılmış diş yerinə təbii görünüşlü həll verir.","Uyğunluğu həkim müayinə edir: sümüyün və diş ətinin vəziyyəti, ümumi sağlamlıq nəzərə alınır.","İmplantın uzunömürlü olması üçün gündəlik gigiyena və həkim nəzarəti vacibdir."]],
+["Breket","Breket taxmazdan əvvəl bilməli olduqlarınız","4 dəq",["Müalicə ortodont müayinəsi ilə başlayır, dişləmə və dişlərin vəziyyəti qiymətləndirilir.","Breket növləri və müalicə müddəti hər pasiyentdə fərqli olur, həkim plan üzrə izah edir.","Müalicə boyu dişləri diqqətlə təmizləmək və nəzarət müayinələrinə vaxtında gəlmək vacibdir."]],
+["Uşaqlar","Uşağı diş həkiminə necə hazırlamalı","3 dəq",["Görüşü sakit izah edin, qorxudan sözlərdən istifadə etməyin.","İlk ziyarəti erkən, ağrı olmadan, profilaktik müayinə üçün planlamaq uşağın həkimə etimadını artırır.","Uşaqlarda diş fırçalamağı oyuna çevirmək vərdişin formalaşmasına kömək edir."]]];
+function av(d){return '<svg class="av" viewBox="0 0 200 200" role="img" aria-label="'+d[0]+'"><rect width="200" height="200" fill="'+d[6]+'"/>'+(d[5]?'<path d="M62 92c0-45 76-45 76 0v62H62z" fill="'+d[4]+'"/>':'')+'<path d="M28 200c0-48 40-62 72-62s72 14 72 62z" fill="#fff"/><path d="M84 140l16 26 16-26" fill="#2E2A7A"/><circle cx="100" cy="92" r="33" fill="'+d[3]+'"/><circle cx="90" cy="92" r="2.4" fill="#2a1d14"/><circle cx="110" cy="92" r="2.4" fill="#2a1d14"/><path d="M91 104q9 7 18 0" stroke="#8a3b3b" fill="none" stroke-width="2.5" stroke-linecap="round"/><path d="M66 88c0-32 68-32 68 0c-10-14-58-14-68 0z" fill="'+d[4]+'"/></svg>'}
+function dc(d){return '<div class="dr">'+av(d)+'<div class="tx"><h3>Dr. '+d[0]+'</h3><span>'+d[1]+'</span><p>'+d[2]+'</p></div></div>'}
+function bc(b,i){return '<a class="pc" href="#blog-'+(i+1)+'"><i>'+b[0]+'</i><h3>'+b[1]+'</h3><p>'+b[3][0].slice(0,110)+'…</p><b>Oxu</b></a>'}
+function $(i){return document.getElementById(i)}
+$('dh').innerHTML=D.slice(0,3).map(dc).join('');$('dall').innerHTML=D.map(dc).join('');
+$('bh').innerHTML=B.slice(0,3).map(bc).join('');$('ball').innerHTML=B.map(bc).join('');
+function route(){
+  var h=location.hash.slice(1)||'ana',v=h,t='';
+  if(h.indexOf('blog-')===0){var b=B[+h.slice(5)-1];if(b){v='post';t=b[1];$('pb').innerHTML='<a class="back" href="#blog">← Bloqa qayıt</a><p style="margin-top:28px"><i style="font-style:normal;color:var(--link);font-weight:600">'+b[0]+' · '+b[2]+' oxu</i></p><h1 style="font-size:clamp(30px,4.4vw,48px);line-height:1.1;letter-spacing:-.025em;margin:0 0 28px;color:var(--head)">'+b[1]+'</h1>'+b[3].map(function(p){return '<p>'+p+'</p>'}).join('')+'<p><a class="btn" href="#elaqe">Qəbula yazıl</a></p>'}else v='ana'}
+  if(!$('v-'+v))v='ana';
+  [].forEach.call(document.querySelectorAll('.view'),function(e){e.classList.toggle('on',e.id==='v-'+v)});
+  [].forEach.call(document.querySelectorAll('#nv a'),function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+(v==='post'?'blog':v))});
+  document.title=(t?t+' — ':'')+'Dental Harmony — Diş klinikası, Bakı';window.scrollTo(0,0);
+}
+function I(k){var P={tooth:'<path d="M7 3C4.5 3 3 5 3 7.5c0 2 1 3.5 1.5 5.5.6 2.5.8 8 3 8 1.8 0 1.5-4 4.5-4s2.7 4 4.5 4c2.2 0 2.4-5.5 3-8 .5-2 1.5-3.5 1.5-5.500C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/>',
+smile:'<circle cx="12" cy="12" r="9"/><path d="M8 14c1 1.5 2.4 2.2 4 2.200s3-.7 4-2.200M9 9.500h.01M15 9.500h.01"/>',
+care:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.500A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+users:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4 1.8 4 4"/>',
+phone:'<path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+pin:'<path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+insta:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.500h.01"/>',
+prot:'<path d="M4 9c0-3 2-5 4-5 1.5 0 2.5 1 4 1s2.5-1 4-1c2 0 4 2 4 5 0 3-2 5-3 7-.5 1.5-1 4-2 4s-1-3-3-3-2 3-3 3-1.5-2.5-2-4c-1-2-3-4-3-7z"/>',
+impl:'<path d="M12 3v3M8 6h8M9 9h6M9.5 12h5M10 15h4l-1 5h-2z"/>',
+zirk:'<path d="M6 4h12l4 5-10 12L2 9zM2 9h20M9 4l3 5 3-5M12 9v12"/>',
+brk:'<rect x="8" y="7" width="8" height="10" rx="2"/><path d="M2 12h6M16 12h6M12 10v4"/>'};
+return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+P[k]+'</svg>'}
+[].forEach.call(document.querySelectorAll('.strip .it'),function(e,i){e.innerHTML='<span class="bx">'+I(['phone','pin','insta'][i])+'</span><span>'+e.innerHTML+'</span>'});
+[].forEach.call(document.querySelectorAll('.cols'),function(c){[].forEach.call(c.children,function(e,i){e.insertAdjacentHTML('afterbegin','<span class="bx">'+I(['smile','care','users'][i])+'</span>')})});
+[].forEach.call(document.querySelectorAll('.tab'),function(e,i){e.innerHTML='<span>'+I(['tooth','prot','impl','zirk','brk'][i])+e.textContent+'</span>'});
+var W='<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">';
+function bs(w,f){return '<rect width="400" height="300" fill="'+w+'"/><rect y="215" width="400" height="85" fill="'+f+'"/>'}
+var SC={
+reception:bs('#EAF4FB','#CFE3F2')+'<circle cx="80" cy="80" r="34" fill="#fff"/><path d="M66 70q14-22 28 0v18q-14 10-28 0z" fill="#2E2A7A"/><rect x="150" y="160" width="230" height="75" rx="8" fill="#2E2A7A"/><rect x="150" y="150" width="230" height="14" rx="5" fill="#4BAEE3"/><rect x="290" y="108" width="56" height="38" rx="4" fill="#17153A"/><rect x="314" y="146" width="8" height="8" fill="#17153A"/><rect x="40" y="170" width="30" height="45" rx="6" fill="#8a5a3c"/><circle cx="55" cy="150" r="26" fill="#5bb37a"/>',
+chair:bs('#F4F9FD','#D3E4F0')+'<path d="M250 40v60q0 20-20 20h-40" fill="none" stroke="#9aa6c8" stroke-width="8" stroke-linecap="round"/><ellipse cx="180" cy="124" rx="40" ry="12" fill="#4BAEE3"/><rect x="90" y="190" width="170" height="26" rx="13" fill="#2E2A7A"/><path d="M90 192q-30-60 10-70l20 10q-20 20 0 60z" fill="#4BAEE3"/><rect x="170" y="216" width="14" height="40" fill="#9aa6c8"/><rect x="130" y="254" width="94" height="10" rx="5" fill="#9aa6c8"/><rect x="310" y="170" width="60" height="70" rx="6" fill="#fff" stroke="#C5D8E8" stroke-width="3"/>',
+sterile:bs('#EAF4FB','#CFE3F2')+'<rect x="40" y="60" width="130" height="130" rx="8" fill="#fff" stroke="#C5D8E8" stroke-width="3"/><path d="M40 125h130M105 60v130" stroke="#C5D8E8" stroke-width="3"/><rect x="210" y="150" width="160" height="14" rx="5" fill="#2E2A7A"/><path d="M225 144l50-22M250 144l60-14M290 144l40-26" stroke="#4BAEE3" stroke-width="6" stroke-linecap="round"/><rect x="200" y="164" width="180" height="60" rx="6" fill="#9fd5f2"/>',
+waiting:bs('#F4F9FD','#D3E4F0')+'<rect x="60" y="150" width="200" height="70" rx="22" fill="#2E2A7A"/><rect x="48" y="170" width="30" height="55" rx="14" fill="#4BAEE3"/><rect x="242" y="170" width="30" height="55" rx="14" fill="#4BAEE3"/><rect x="300" y="190" width="30" height="40" rx="5" fill="#8a5a3c"/><circle cx="315" cy="170" r="30" fill="#5bb37a"/><rect x="80" y="50" width="70" height="50" rx="4" fill="#fff" stroke="#4BAEE3" stroke-width="4"/><rect x="170" y="60" width="50" height="40" rx="4" fill="#fff" stroke="#4BAEE3" stroke-width="4"/>',
+smile:'<rect width="400" height="300" fill="#2E2A7A"/><circle cx="330" cy="50" r="90" fill="#4BAEE3" opacity=".25"/><path d="M80 120q120 130 240 0z" fill="#fff"/><path d="M80 120q120 130 240 0" fill="none" stroke="#4BAEE3" stroke-width="10" stroke-linecap="round"/><path d="M130 150v30M160 160v40M200 165v42M240 160v40M270 150v30" stroke="#D9E6F0" stroke-width="3"/>',
+kids:bs('#EAF4FB','#CFE3F2')+'<path d="M90 120v100M200 100v120M300 130v90" stroke="#9aa6c8" stroke-width="3"/><circle cx="90" cy="95" r="30" fill="#4BAEE3"/><circle cx="200" cy="75" r="32" fill="#2E2A7A"/><circle cx="300" cy="105" r="28" fill="#F2C14E"/><rect x="40" y="205" width="40" height="40" rx="6" fill="#E96E6E"/><rect x="85" y="215" width="34" height="30" rx="6" fill="#4BAEE3"/>'};
+var G=[['reception','Qəbul zonası'],['chair','Müalicə otağı'],['sterile','Steril zona'],['waiting','Gözləmə zalı'],['smile','Gülüş dizaynı'],['kids','Uşaq guşəsi']];
+function fg(a){return a.map(function(x){return '<figure>'+W+SC[x[0]]+'</svg><figcaption>'+x[1]+'</figcaption></figure>'}).join('')}
+$('gal').innerHTML=fg(G);$('gal2').innerHTML=fg(G.slice(0,2));
+addEventListener('hashchange',route);route();
+</script></body></html>
